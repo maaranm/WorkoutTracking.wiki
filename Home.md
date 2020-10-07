@@ -17,7 +17,7 @@ Once the program is running press s to select the object using the cursor and hi
 
 # Current Progress
 KCF, CSRT and MedianFlow have all been tested and it has been determined that CSRT provides the best tracking results both in real-time and on pre-recorded videos for this application. Moving forward this is the algorithm that will be used.
-[Video Demonstraction of Current Progress](https://www.youtube.com/embed/wm1UAulhDWU)
+[Video Demonstraction of Current Progress](https://www.youtube.com/watch?v=wm1UAulhDWU&ab_channel=MaaranThas)
 
 # Next Steps
 > ## Next Commit
