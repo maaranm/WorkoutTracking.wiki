@@ -16,7 +16,8 @@ By default this will use the webcam and run using the kcf tracking algorithm. To
 Once the program is running press s to select the object using the cursor and hit enter once selected. Use q to exit the program while it is running.
 
 # Current Progress
-KCF, CSRT and MedianFlow have all been tested and it has been determined that CSRT provides the best tracking results both in real-time and on pre-recorded videos for this application. Moving forward this is the algorithm that will be used. 
+KCF, CSRT and MedianFlow have all been tested and it has been determined that CSRT provides the best tracking results both in real-time and on pre-recorded videos for this application. Moving forward this is the algorithm that will be used.
+[Video Demonstraction of Current Progress](<iframe width="560" height="315" src="https://www.youtube.com/embed/wm1UAulhDWU" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>)
 
 # Next Steps
 > ## Next Commit
